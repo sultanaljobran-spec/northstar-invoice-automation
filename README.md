@@ -6,9 +6,9 @@
 
 AI-assisted invoice processing, ERP integration, purchase order matching and exception management. A privately developed enterprise software portfolio by **Sultan Aljobran**.
 
-[![Play the Northstar film. Five units invoiced and four available on the purchase order.](media/preview.jpg)](media/Northstar-Heart-HD.mp4)
+https://github.com/user-attachments/assets/a5430235-f154-4ee2-8bff-87d3abfb26c8
 
-**[Watch Demo](media/Northstar-Heart-HD.mp4)** · **[Try Interactive Demo](https://sultanaljobran-spec.github.io/northstar-invoice-automation/)** · **[Download Offline Demo](https://github.com/sultanaljobran-spec/northstar-invoice-automation/raw/refs/heads/main/offline/Northstar.html?download=1)**
+**[Watch Demo](https://sultanaljobran-spec.github.io/northstar-invoice-automation/media/Northstar-Heart-HD.mp4)** · **[Try Interactive Demo](https://sultanaljobran-spec.github.io/northstar-invoice-automation/)** · **[Download Offline Demo](https://github.com/sultanaljobran-spec/northstar-invoice-automation/raw/refs/heads/main/offline/Northstar.html?download=1)**
 
 [Read the English transcript](media/transcript.md)
 
