@@ -1,3 +1,6 @@
+// Northstar | Developed by Sultan Aljobran
+// SPDX-FileCopyrightText: 2026 Sultan Aljobran
+// All rights reserved.
 /* This is a set of scripted scenes. There is no invoice reader or matching engine here. */
 'use strict';
 const examples = (() => {

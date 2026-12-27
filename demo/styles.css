@@ -1,3 +1,8 @@
+/*
+Northstar | Developed by Sultan Aljobran
+SPDX-FileCopyrightText: 2026 Sultan Aljobran
+All rights reserved.
+*/
 :root{color-scheme:dark;--bg:#0b0c12;--rail:#101117;--card:#15161f;--line:#303244;--border:#777b95;--ink:#f5f5fa;--sub:#b7bbd0;--purple:#bbacff;--green:#74e4c1;--amber:#ffc48c;--red:#ff999b;--pink:#ff92bc;--purple-bg:#282440;--easing:cubic-bezier(.2,.75,.25,1)}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 Inter,"Segoe UI",Arial,sans-serif}

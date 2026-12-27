@@ -8,16 +8,16 @@ AI-assisted invoice processing, ERP integration, purchase order matching and exc
 
 [![Play the Northstar film. Five units invoiced and four available on the purchase order.](media/preview.jpg)](media/Northstar-Heart-HD.mp4)
 
-**[Watch Demo](media/Northstar-Heart-HD.mp4)** · **[Try Interactive Demo](https://github.com/sultanaljobran-spec/northstar-invoice-automation/archive/refs/heads/main.zip)** · **[Download Offline Demo](https://github.com/sultanaljobran-spec/northstar-invoice-automation/raw/refs/heads/main/offline/Northstar.html?download=1)**
+**[Watch Demo](media/Northstar-Heart-HD.mp4)** · **[Try Interactive Demo](https://sultanaljobran-spec.github.io/northstar-invoice-automation/)** · **[Download Offline Demo](https://github.com/sultanaljobran-spec/northstar-invoice-automation/raw/refs/heads/main/offline/Northstar.html?download=1)**
 
 [Read the English transcript](media/transcript.md)
 
 ## Try the interactive demo
 
-**Private preview.** Sign in with an authorized GitHub account. The demo runs locally while public hosting is on hold.
+The interactive link opens the browser demo on GitHub Pages after deployment. You can also run it locally without a server.
 
-- **Try Interactive Demo** downloads the static showcase as a ZIP. Extract it and open [index.html](index.html) in a modern browser. Keep the adjacent folders in place.
-- **Download Offline Demo** opens the standalone file. If your browser displays its source, save it as `Northstar.html` or use **Download raw file** on the [file page](offline/Northstar.html). Open the saved file in a browser. It contains the entire simulation.
+- **Offline demo** — Save [Northstar.html](offline/Northstar.html) using **Download raw file** and open it in a modern browser. All examples and assets are included.
+- **Local site** — Open [index.html](index.html) from an extracted copy of the repository. Keep the adjacent folders in place.
 
 Start with **New batch**, choose **Successful match**, select both samples and start processing. Open an invoice reference to compare it with the order. Use **Batch history** to jump between examples or **Replay** to watch a batch again.
 

@@ -1,3 +1,6 @@
+// Northstar | Developed by Sultan Aljobran
+// SPDX-FileCopyrightText: 2026 Sultan Aljobran
+// All rights reserved.
 'use strict';
 (() => {
   const $ = selector => document.querySelector(selector);
